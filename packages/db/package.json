@@ -1,5 +1,8 @@
 {
-  "name": "db",
+  "name": "@repo/db",
+  "exports": {
+    "./client": "./index.ts"
+  },
   "module": "index.ts",
   "type": "module",
   "private": true,
@@ -10,6 +13,8 @@
     "typescript": "^5"
   },
   "dependencies": {
+    "@types/dotenv": "^8.2.3",
+    "dotenv": "^17.2.3",
     "prisma": "^6.18.0"
   }
 }
